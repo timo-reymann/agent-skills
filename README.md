@@ -1,5 +1,7 @@
 # agent-skills
 
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+
 A small catalog of reusable agent skills, written to work with **Claude Code**
 and **OpenCode** from a single copy.
 
@@ -108,3 +110,7 @@ rm -rf ~/.claude/skills/<name>     # or by hand
 4. Run `./install.sh` again (it only adds new links).
 5. Keep the folder self-contained; extra files are fine
    (`<name>/references/…`), they travel with the symlink.
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
